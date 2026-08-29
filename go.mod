@@ -1,5 +1,5 @@
 module github.com/caleberi/linkparser
 
-go 1.17
+go 1.25.0
 
-require golang.org/x/net v0.0.0-20220225172249-27dd8689420f // indirect
+require golang.org/x/net v0.55.0
